@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #e5e7eb;
+  font-family: system-ui, sans-serif;
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  padding: 80px 8vw;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 3.4rem;
+  margin: 0 0 10px;
+}
+
+.gradient {
+  background: linear-gradient(120deg, #38bdf8, #a855f7, #f97316);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-subtitle {
+  color: #9ca3af;
+  margin-bottom: 24px;
+}
+
+/* BUTTONS 3D */
+.buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.btn-3d {
+  padding: 12px 26px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 10px 0 #0b1120;
+  transition: 0.15s;
+}
+
+.btn-3d.primary {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #0b1120;
+}
+
+.btn-3d.ghost {
+  background: transparent;
+  border: 1px solid #4b5563;
+  color: #e5e7eb;
+}
+
+.btn-3d:hover {
+  transform: translateY(3px);
+  box-shadow: 0 6px 0 #0b1120;
+}
+
+.btn-3d:active {
+  transform: translateY(6px);
+  box-shadow: 0 2px 0 #0b1120;
+}
+
+/* CAROUSEL */
+.carousel-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4/5;
+  border-radius: 24px;
+  overflow: hidden;
+  animation: float 6s ease-in-out infinite;
+}
+
+.carousel-img {
+  object-fit: cover;
+}
+
+.dots {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  justify-content: center;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #4b5563;
+  border: none;
+}
+
+.dot.active {
+  width: 18px;
+  background: #38bdf8;
+}
+
+/* CTA */
+.cta {
+  padding: 60px 8vw;
+  text-align: center;
+}
+
+.contact-form {
+  max-width: 420px;
+  margin: 24px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #374151;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
